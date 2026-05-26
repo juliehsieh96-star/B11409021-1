@@ -116,7 +116,23 @@ PS C:\Users\Wayne\Downloads\irs_1778637218f05b810d862181360a9068106b9bd802a08b79
 請貼上重構後生成的 records.json 前幾行內容：
 
 ```json
-# 請貼在此處
+# 請貼在此處[
+  {
+    "name": "breakfast",
+    "price": 100,
+    "category": "eat"
+  },
+  {
+    "name": "bus",
+    "price": 20,
+    "category": "walk"
+  },
+  {
+    "name": "dinner",
+    "price": 150,
+    "category": "eat"
+  }
+]
 ```
 
 ## 四、 Git 提交紀錄 (Commit History) (20%)
