@@ -69,7 +69,45 @@ AI 在撰寫過程中是否有出錯？（例如：漏寫了某個功能、語�
 
 1. 測試結果截圖 (Terminal)
 
->> 請貼在此處
+>> 請貼在此處python ./refined_tracker.py
+Refined Tracker v0.1
+Commands:
+  add NAME/PRICE/CATEGORY   Add a new record (PRICE integer)
+  show                      Show all records
+  totals                    Print total spend and per-category totals
+  save                      Persist changes to disk
+  clear                     Remove all records and delete storage file
+  help                      Show this help
+  exit                      Save and exit
+> add breakfast/100/eat
+Added (in-memory). Call `save` to persist.
+> add bus/20/walk
+Added (in-memory). Call `save` to persist.
+> add dinner/150/eat
+Added (in-memory). Call `save` to persist.
+> show
+[
+  {
+    "name": "breakfast",
+    "price": 100,
+    "category": "eat"
+  },
+  {
+    "name": "bus",
+    "price": 20,
+    "category": "walk"
+  },
+  {
+    "name": "dinner",
+    "price": 150,
+    "category": "eat"
+  }
+]
+> exit
+Total: 270
+By category: {'eat': 250, 'walk': 20}
+PS C:\Users\Wayne\Downloads\irs_1778637218f05b810d862181360a9068106b9bd802a08b7962 (3)\0513上機模擬考_有網路> 
+
 
 請貼上執行程式並輸入 show 後，顯示資料清單的截圖（或文字紀錄）。
 
